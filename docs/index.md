@@ -139,6 +139,8 @@ curl --proto '=https' --tlsv1.2 -sSf https://carthage.software/mago.sh | bash
     <p>Mago is free and open source, made possible by these amazing sponsors.</p>
   </div>
   <!-- SPONSORS_START -->
+<div class="sponsor-tier"><div class="sponsor-tier-grid"><a href="https://monbillet.ch" title="monbillet.ch" target="_blank" rel="noopener" class="sponsor-card sponsor-gold"><img src="https://avatars.githubusercontent.com/u/80467109?v=4&s=128" alt="monbillet.ch"><span>monbillet.ch</span></a>
+</div></div>
 <div class="sponsor-tier"><div class="sponsor-tier-grid"><a href="https://github.com/jasonrm" title="Jason R. McNeil" target="_blank" rel="noopener" class="sponsor-card sponsor-silver"><img src="https://avatars.githubusercontent.com/u/39949?u=69c0e4fb08c439250978d41dbc3371d2f0609b98&v=4&s=80" alt="Jason R. McNeil"><span>Jason R. McNeil</span></a>
 <a href="https://ofcompute.rs/" title="Vincent Berset" target="_blank" rel="noopener" class="sponsor-card sponsor-silver"><img src="https://avatars.githubusercontent.com/u/5173120?u=95efc76cd8fc804536dc6dd25781a95b650bf902&v=4&s=80" alt="Vincent Berset"><span>Vincent Berset</span></a>
 </div></div>
